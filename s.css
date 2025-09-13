@@ -1,0 +1,21 @@
+.con1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  
+}
+.box {
+  widht:200px;
+  height:100px;
+  background-color:red;
+  text-align: center;
+  line-height: 100px;
+  border-radius:30%;
+}
+body {background: linear-gradient(to left,blue,Darkblue)}
+
+.h1 {
+  background:linear-gradient(to left,red,Darkred);
+  box-shadow: 5px 5px 10px black;
+}
